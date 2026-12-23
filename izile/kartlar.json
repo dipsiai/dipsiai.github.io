@@ -1,0 +1,97 @@
+{
+ "sosyal": [
+  {
+   "ad": "YouTube",
+   "adres": "https://www.youtube.com/@Dipsi9Studio"
+  },
+  {
+   "ad": "Instagram",
+   "adres": "https://www.instagram.com/dipsi9studio"
+  },
+  {
+   "ad": "TikTok",
+   "adres": "https://www.tiktok.com/@dipsi9studio"
+  },
+  {
+   "ad": "X",
+   "adres": "https://x.com/dipsi9studio"
+  }
+ ],
+ "bolumler": [
+  {
+   "baslik": "Android oyunları",
+   "kartlar": [
+    {
+     "ad": "Gulp & Grow",
+     "yazi": "Minik bir larva olarak başla, yiyerek büyü, gölden denize ulaş.",
+     "resim": "gulpgrow.jpg",
+     "adres": "https://play.google.com/store/apps/details?id=com.dipsi9.gulpandgrow",
+     "dugme": "Google Play'de aç",
+     "etiket": ""
+    },
+    {
+     "ad": "Sudoku Kafadarları",
+     "yazi": "1000 sudoku, 5 zorluk ve yanında kafadarların.",
+     "resim": "sudoku.jpg",
+     "adres": "https://play.google.com/store/apps/details?id=com.dipsi9.sudoku",
+     "dugme": "Google Play'de aç",
+     "etiket": ""
+    },
+    {
+     "ad": "Swing & Stack",
+     "yazi": "Sallanan katları bırak, düzgünce diz, kuleni göğe yükselt.",
+     "resim": "swingstack.jpg",
+     "adres": "https://www.youtube.com/@Dipsi9Studio",
+     "dugme": "YouTube'da izle",
+     "etiket": "Yakında"
+    },
+    {
+     "ad": "Mitten Wars: Fort",
+     "yazi": "Kalk, nişan al, fırlat, eğil! Kardan kalenden savaş.",
+     "resim": "mittenfort.jpg",
+     "adres": "https://www.youtube.com/@Dipsi9Studio",
+     "dugme": "YouTube'da izle",
+     "etiket": "Yakında"
+    },
+    {
+     "ad": "Mitten Wars: Arena",
+     "yazi": "Dört oyuncu, iki dakika, karlı bir park.",
+     "resim": "mittenarena.jpg",
+     "adres": "https://www.youtube.com/@Dipsi9Studio",
+     "dugme": "YouTube'da izle",
+     "etiket": "Yakında"
+    },
+    {
+     "ad": "Mitten Wars: Waves",
+     "yazi": "Üç kişilik takımını yönet, dalga dalga gelenlere dayan.",
+     "resim": "mittenwaves.jpg",
+     "adres": "https://www.youtube.com/@Dipsi9Studio",
+     "dugme": "YouTube'da izle",
+     "etiket": "Yakında"
+    }
+   ]
+  },
+  {
+   "baslik": "iPhone oyunları",
+   "kartlar": [
+    {
+     "ad": "Gulp & Grow",
+     "yazi": "Minik bir larva olarak başla, yiyerek büyü, gölden denize ulaş.",
+     "resim": "gulpgrow.jpg",
+     "adres": "https://www.youtube.com/@Dipsi9Studio",
+     "dugme": "YouTube'da izle",
+     "etiket": "Yakında"
+    },
+    {
+     "ad": "Sudoku Kafadarları",
+     "yazi": "1000 sudoku, 5 zorluk ve yanında kafadarların.",
+     "resim": "sudoku.jpg",
+     "adres": "https://www.youtube.com/@Dipsi9Studio",
+     "dugme": "YouTube'da izle",
+     "etiket": "Yakında"
+    }
+   ]
+  }
+ ],
+ "kahve": null
+}
