@@ -20,6 +20,36 @@
  "baslik": "Oyunlarımız",
  "kartlar": [
   {
+   "baslik": "Kulüp duyurusu",
+   "ad": "Örnek Kupa (deneme)",
+   "yazi": "Bu bir denemedir. Yarışın kısa tanıtımı burada yazar.",
+   "resim": "ornek-kulup.jpg",
+   "adres": "https://dipsiai.github.io/",
+   "bitis": "2026-12-26",
+   "magaza": [
+    {
+     "ad": "Kayıt ve bilgi",
+     "alt": "",
+     "adres": "https://dipsiai.github.io/"
+    }
+   ]
+  },
+  {
+   "baslik": "Reklam",
+   "ad": "Örnek Pusula (deneme)",
+   "yazi": "Bu bir denemedir. Ürünün kısa tanıtımı burada yazar.",
+   "resim": "ornek-reklam.jpg",
+   "adres": "https://dipsiai.github.io/",
+   "bitis": "2026-12-26",
+   "magaza": [
+    {
+     "ad": "Siteye git",
+     "alt": "",
+     "adres": "https://dipsiai.github.io/"
+    }
+   ]
+  },
+  {
    "ad": "Gulp & Grow",
    "yazi": "Minik bir larva olarak başla, yiyerek büyü, gölden denize ulaş.",
    "resim": "gulpgrow.jpg",
