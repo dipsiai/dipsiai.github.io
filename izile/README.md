@@ -10,7 +10,7 @@ Yanlış yazılan dosya programı bozmaz: en son çalışan hali görünmeye dev
 
 ```json
   {
-   "baslik": "Kulüp duyurusu",
+   "baslik": "Duyuru",
    "ad": "Bahar Kupası",
    "yazi": "14 Mart, Belgrad Ormanı. Kayıtlar açık!",
    "resim": "bahar-kupasi.jpg",
@@ -20,7 +20,7 @@ Yanlış yazılan dosya programı bozmaz: en son çalışan hali görünmeye dev
   },
 ```
 
-- `baslik`: kartın üstündeki başlık. Yazılmazsa dosyanın genel `baslik`ı ("Oyunlarımız") görünür. Ücretliyse "Reklam" yaz.
+- `baslik`: kartın üstündeki başlık; kısa olsun (en çok 10-12 harf). Yazılmazsa dosyanın genel `baslik`ı ("Oyunlarımız") görünür. Ücretliyse "Reklam" yaz.
 - `bitis`: son gösterileceği gün. Ertesi gün kart kendiliğinden kalkar. Yazılmazsa hep durur.
 - `adres`: resme basınca açılan sayfa; `https://` ile başlamalı.
 - Reklam yoksa bir şey yapmaya gerek yok, yalnız oyunlar döner. `kartlar` tamamen boşsa kart hiç görünmez.
