@@ -22,6 +22,7 @@ Yanlış yazılan dosya programı bozmaz: en son çalışan hali görünmeye dev
 
 - `baslik`: kartın üstündeki başlık; kısa olsun (en çok 10-12 harf). Yazılmazsa dosyanın genel `baslik`ı ("Oyunlarımız") görünür. Ücretliyse "Reklam" yaz.
 - `bitis`: son gösterileceği gün. Ertesi gün kart kendiliğinden kalkar. Yazılmazsa hep durur.
+- `en`: isteğe bağlı İngilizcesi, ör. `"en": {"baslik": "News", "ad": "Spring Cup", "yazi": "14 March, Belgrad Forest."}`. Yazılmazsa Türkçesi görünür.
 - `adres`: resme basınca açılan sayfa; `https://` ile başlamalı.
 - Reklam yoksa bir şey yapmaya gerek yok, yalnız oyunlar döner. `kartlar` tamamen boşsa kart hiç görünmez.
 

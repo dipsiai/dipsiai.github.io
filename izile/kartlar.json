@@ -32,7 +32,19 @@
      "alt": "",
      "adres": "https://dipsiai.github.io/"
     }
-   ]
+   ],
+   "en": {
+    "baslik": "News",
+    "ad": "Sample Cup (test)",
+    "yazi": "This is a test. A short text about the race goes here.",
+    "magaza": [
+     {
+      "ad": "Sign up & info",
+      "alt": "",
+      "adres": "https://dipsiai.github.io/"
+     }
+    ]
+   }
   },
   {
    "baslik": "Reklam",
@@ -47,7 +59,19 @@
      "alt": "",
      "adres": "https://dipsiai.github.io/"
     }
-   ]
+   ],
+   "en": {
+    "baslik": "Ad",
+    "ad": "Sample Compass (test)",
+    "yazi": "This is a test. A short text about the product goes here.",
+    "magaza": [
+     {
+      "ad": "Visit website",
+      "alt": "",
+      "adres": "https://dipsiai.github.io/"
+     }
+    ]
+   }
   },
   {
    "ad": "Gulp & Grow",
@@ -63,7 +87,10 @@
      "ad": "App Store",
      "adres": ""
     }
-   ]
+   ],
+   "en": {
+    "yazi": "Start as a tiny larva, eat, grow and reach the sea."
+   }
   },
   {
    "ad": "Sudoku Kafadarları",
@@ -79,7 +106,11 @@
      "ad": "App Store",
      "adres": ""
     }
-   ]
+   ],
+   "en": {
+    "ad": "Sudoku Buddies",
+    "yazi": "1000 puzzles, 5 difficulty levels and a team of buddies."
+   }
   },
   {
    "ad": "Swing & Stack",
@@ -95,7 +126,10 @@
      "ad": "App Store",
      "adres": ""
     }
-   ]
+   ],
+   "en": {
+    "yazi": "Drop the swinging floors, stack them neatly, reach the sky."
+   }
   },
   {
    "ad": "Mitten Wars: Fort",
@@ -107,7 +141,10 @@
      "ad": "Google Play",
      "adres": ""
     }
-   ]
+   ],
+   "en": {
+    "yazi": "Pop up, aim, throw, duck! Fight from your snow fort."
+   }
   },
   {
    "ad": "Mitten Wars: Arena",
@@ -119,7 +156,10 @@
      "ad": "Google Play",
      "adres": ""
     }
-   ]
+   ],
+   "en": {
+    "yazi": "Four players, two minutes, one snowy park."
+   }
   },
   {
    "ad": "Mitten Wars: Waves",
@@ -131,8 +171,14 @@
      "ad": "Google Play",
      "adres": ""
     }
-   ]
+   ],
+   "en": {
+    "yazi": "Lead a team of three and hold out wave after wave."
+   }
   }
  ],
- "kahve": null
+ "kahve": null,
+ "en": {
+  "baslik": "Our games"
+ }
 }
